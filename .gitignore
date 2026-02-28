@@ -1,0 +1,28 @@
+# ─── Secrets — NEVER commit these ────────────────────────────────────────────
+.env
+*.pem *.key *.p12 *.jks *.crt
+
+# ─── Maven build ─────────────────────────────────────────────────────────────
+target/
+*.jar *.war *.ear
+!.mvn/wrapper/maven-wrapper.jar
+*.class
+
+# ─── Spring / Application runtime ────────────────────────────────────────────
+uploads/
+test-uploads/
+spring.log
+*.log
+logs/
+
+# ─── IDEs ────────────────────────────────────────────────────────────────────
+.idea/
+*.iml *.iws *.ipr
+.classpath .project .settings/
+.vscode/
+*.swp *.swo
+
+# ─── OS ──────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
